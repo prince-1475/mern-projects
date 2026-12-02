@@ -1,0 +1,154 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Main App */
+.app {
+  min-height: 100vh;
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+}
+
+.app > h1 {
+  font-size: 32px;
+  color: #e2e8f0;
+  text-align: center;
+}
+
+/* Common Cards */
+.clock,
+.stopwatch {
+  width: 100%;
+  max-width: 500px;
+  background: #1e293b;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.clock h2,
+.stopwatch h2 {
+  font-size: 22px;
+  margin-bottom: 25px;
+  color: #94a3b8;
+}
+
+/* Digital Clock */
+.clock h1 {
+  font-size: 42px;
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.clock p {
+  color: #cbd5e1;
+  font-size: 16px;
+}
+
+/* Stopwatch */
+.stopwatch h1 {
+  font-size: 48px;
+  color: #a78bfa;
+  margin-bottom: 25px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Buttons */
+.stopwatch button {
+  padding: 12px 22px;
+  margin: 6px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  background: #334155;
+  color: white;
+}
+
+.stopwatch button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  opacity: 0.85;
+}
+
+.stopwatch button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Individual Buttons */
+.stopwatch button:first-of-type {
+  background: #16a34a;
+}
+
+.stopwatch button:nth-of-type(2) {
+  background: #ea580c;
+}
+
+.stopwatch button:nth-of-type(3) {
+  background: #2563eb;
+}
+
+.stopwatch button:nth-of-type(4) {
+  background: #dc2626;
+}
+
+/* Lap Records */
+.stopwatch h3 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #cbd5e1;
+}
+
+.stopwatch p {
+  padding: 12px;
+  margin-top: 8px;
+  background: #334155;
+  border-radius: 8px;
+  color: #e2e8f0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .app {
+    padding: 30px 15px;
+  }
+
+  .app > h1 {
+    font-size: 25px;
+  }
+
+  .clock,
+  .stopwatch {
+    padding: 25px 15px;
+  }
+
+  .clock h1 {
+    font-size: 32px;
+  }
+
+  .stopwatch h1 {
+    font-size: 38px;
+  }
+
+  .stopwatch button {
+    padding: 11px 16px;
+    font-size: 13px;
+  }
+}
