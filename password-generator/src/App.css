@@ -1,0 +1,131 @@
+
+.app {
+  width: 90%;
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 35px;
+  background: #1e293b;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #38bdf8;
+}
+
+/* Password Display */
+
+.password-display {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.password-display input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  background: #0f172a;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.password-display button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #0ea5e9;
+  color: white;
+  font-weight: bold;
+}
+
+.password-display button:hover {
+  background: #0284c7;
+}
+
+/* Password Strength */
+
+.password-strength {
+  margin-bottom: 25px;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.password-strength strong {
+  color: #22c55e;
+}
+
+/* Password Options */
+
+.password-options {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.password-options > div {
+  color: #e2e8f0;
+  font-size: 15px;
+}
+
+.password-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.password-options input[type="range"] {
+  width: 100%;
+  margin-top: 12px;
+  accent-color: #0ea5e9;
+}
+
+.password-options input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: #0ea5e9;
+}
+
+/* Generate Button */
+
+.app > button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #0ea5e9;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.app > button:hover {
+  background: #0284c7;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+
+@media (max-width: 500px) {
+  .app {
+    width: 94%;
+    margin: 40px auto;
+    padding: 22px;
+  }
+
+  .app h1 {
+    font-size: 23px;
+  }
+
+  .password-display button {
+    padding: 12px;
+  }
+}
